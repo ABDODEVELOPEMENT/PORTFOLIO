@@ -1,0 +1,8 @@
+# Version de production générée par : node build.mjs
+dist/
+
+# Configuration locale de l’éditeur
+.claude/
+node_modules/
+.DS_Store
+Thumbs.db

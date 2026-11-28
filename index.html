@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdelwahab Al Barkan | Développeur Full Stack &amp; Entrepreneur digital</title>
+  <meta name="description" content="Abdelwahab Al Barkan — Full Stack Developer, Digital Entrepreneur and Digital Marketing Strategist based in Larache, Morocco. 180K+ YouTube community built from zero.">
+  <meta name="theme-color" content="#0b1833">
+  <link rel="icon" href="assets/img/avatar-96.webp" type="image/webp">
+  <!-- Ressources critiques : CSS d’abord (bloque le rendu), puis image principale et polices pour un affichage immédiat -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" type="image/avif" href="assets/img/profile-fade-640.avif" imagesrcset="assets/img/profile-fade-480.avif 480w, assets/img/profile-fade-640.avif 640w, assets/img/profile-fade-900.avif 900w, assets/img/profile-fade-1312.avif 1312w" imagesizes="(min-width: 1440px) 560px, (min-width: 1024px) 520px, (min-width: 768px) 460px, 270px" fetchpriority="high">
+  <link rel="preload" href="assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/poppins-800.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+
+  <a class="skip-link" href="#main" data-i18n="skip">Aller au contenu</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#accueil" class="brand" aria-label="Abdelwahab Al Barkan">
+        <span class="brand-mark" aria-hidden="true"><img src="assets/img/avatar-96.webp" alt="" width="40" height="40" decoding="async"></span>
+        <span class="brand-text"><strong>Abdelwahab</strong><small>Al Barkan</small></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#accueil" data-i18n="nav_home">Accueil</a></li>
+          <li><a href="#apropos" data-i18n="nav_about">À propos</a></li>
+          <li><a href="#parcours" data-i18n="nav_jr">Parcours</a></li>
+          <li><a href="#competences" data-i18n="nav_skills">Compétences</a></li>
+          <li><a href="#formation" data-i18n="nav_edu">Formation</a></li>
+          <li><a href="#experience" data-i18n="nav_exp">Expérience</a></li>
+          <li><a href="#projets" data-i18n="nav_proj">Projets</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+        <span class="nav-underline" aria-hidden="true"></span>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeBtn" class="theme-switch" type="button" role="switch" aria-checked="false" aria-label="Mode clair / sombre">
+          <i class="fa-solid fa-moon t-ico t-moon" aria-hidden="true"></i><i class="fa-solid fa-sun t-ico t-sun" aria-hidden="true"></i>
+          <span class="knob" aria-hidden="true"><i class="fa-solid fa-moon k-moon"></i><i class="fa-solid fa-sun k-sun"></i></span>
+        </button>
+
+        <div class="lang-switch" id="langSwitch">
+          <button class="lang-btn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu" aria-label="Langue">
+            <img id="langFlag" src="assets/icons/flags/fr-w40.png" alt="" width="20" height="14"><span id="langCode">FR</span><i class="fa-solid fa-chevron-down chev" aria-hidden="true"></i>
+          </button>
+          <ul class="lang-menu" id="langMenu">
+            <li><button type="button" data-lang="fr"><img src="assets/icons/flags/fr-w40.png" alt="" width="20" height="14" loading="lazy">Français</button></li>
+            <li><button type="button" data-lang="en"><img src="assets/icons/flags/gb-w40.png" alt="" width="20" height="14" loading="lazy">English</button></li>
+            <li><button type="button" data-lang="ar"><img src="assets/icons/flags/ma-w40.png" alt="" width="20" height="14" loading="lazy">العربية</button></li>
+          </ul>
+        </div>
+
+        <button id="burger" class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" id="progress" aria-hidden="true"></div>
+  </header>
+
+  <!-- ============ MENU MOBILE (tiroir) ============ -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu" inert>
+    <div class="drawer-head">
+      <a href="#accueil" class="brand" data-close>
+        <span class="brand-mark" aria-hidden="true"><img src="assets/img/avatar-96.webp" alt="" width="40" height="40" decoding="async"></span>
+        <span class="brand-text"><strong>Abdelwahab</strong><small>Al Barkan</small></span>
+      </a>
+      <button class="drawer-close" id="drawerClose" type="button" aria-label="Fermer le menu"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    </div>
+
+    <nav aria-label="Navigation mobile">
+      <ol class="drawer-links">
+        <li style="--i:0"><a href="#accueil" data-close><span class="dl-num">01</span><span data-i18n="nav_home">Accueil</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
+        <li style="--i:1"><a href="#apropos" data-close><span class="dl-num">02</span><span data-i18n="nav_about">À propos</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
+        <li style="--i:2"><a href="#parcours" data-close><span class="dl-num">03</span><span data-i18n="nav_jr">Parcours</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
+        <li style="--i:3"><a href="#competences" data-close><span class="dl-num">04</span><span data-i18n="nav_skills">Compétences</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
+        <li style="--i:4"><a href="#formation" data-close><span class="dl-num">05</span><span data-i18n="nav_edu">Formation</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
+        <li style="--i:5"><a href="#experience" data-close><span class="dl-num">06</span><span data-i18n="nav_exp">Expérience</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
+        <li style="--i:6"><a href="#projets" data-close><span class="dl-num">07</span><span data-i18n="nav_proj">Projets</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
+        <li style="--i:7"><a href="#trading" data-close><span class="dl-num">08</span><span data-i18n="nav_tr">Trading</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
+        <li style="--i:8"><a href="#contact" data-close><span class="dl-num">09</span><span data-i18n="nav_contact">Contact</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
+      </ol>
+    </nav>
+
+    <div class="drawer-foot">
+      <div class="seg" role="group" aria-label="Langue">
+        <button type="button" data-lang="fr">FR</button>
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="ar">AR</button>
+      </div>
+      <a href="#contact" class="btn btn-primary btn-block" data-close><i class="fa-regular fa-paper-plane" aria-hidden="true"></i> <span data-i18n="btn_contact">Me contacter</span></a>
+      <a class="drawer-mail" href="mailto:abdelwahabalbarkan2018@gmail.com"><i class="fa-regular fa-envelope" aria-hidden="true"></i> abdelwahabalbarkan2018@gmail.com</a>
+    </div>
+  </aside>
+
+  <main id="main" tabindex="-1">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="accueil">
+      <div class="constellation" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow"><i class="fa-regular fa-hand wave" aria-hidden="true"></i> <b data-i18n="hero_hi">Bonjour, je suis</b></p>
+          <h1>Abdelwahab <span class="accent">Al Barkan</span></h1>
+          <h2 class="typed"><span id="typed">Développeur Full Stack</span><span class="cursor" aria-hidden="true">|</span></h2>
+          <p class="lead" data-i18n="hero_lead">Je conçois des expériences digitales, je fais grandir des entreprises et je transforme les idées en opportunités.</p>
+          <a href="#formation" class="study-badge"><i class="fa-solid fa-graduation-cap"></i><span><b data-i18n="hero_study_t">Licence privée : Big Data, Cybersécurité &amp; IA</b><small data-i18n="hero_study_s">Université Ibn Tofail — Kénitra · 2025 – 2026</small></span></a>
+          <div class="btns">
+            <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> <span data-i18n="btn_contact">Me contacter</span></a>
+            <a href="assets/CV.pdf" class="btn btn-outline" target="_blank" rel="noopener"><i class="fa-solid fa-download"></i> <span data-i18n="btn_cv">Voir mon CV</span></a>
+          </div>
+          <div class="socials">
+            <!-- Remplace # par tes vrais liens -->
+            <a href="#" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo">
+            <!-- Remplace assets/img/profile.webp (photo principale) par ta photo -->
+            <picture>
+              <source type="image/avif" srcset="assets/img/profile-fade-480.avif 480w, assets/img/profile-fade-640.avif 640w, assets/img/profile-fade-900.avif 900w, assets/img/profile-fade-1312.avif 1312w" sizes="(min-width: 1440px) 560px, (min-width: 1024px) 520px, (min-width: 768px) 460px, 270px">
+              <img src="assets/img/profile-fade-640.webp" srcset="assets/img/profile-fade-480.webp 480w, assets/img/profile-fade-640.webp 640w, assets/img/profile-fade-900.webp 900w, assets/img/profile-fade-1312.webp 1312w" sizes="(min-width: 1440px) 560px, (min-width: 1024px) 520px, (min-width: 768px) 460px, 270px" width="1312" height="1199" fetchpriority="high" alt="Photo d'Abdelwahab Al Barkan" onerror="this.parentElement.style.display='none';this.parentElement.nextElementSibling.style.display='flex'">
+            </picture>
+            <div class="photo-fallback" style="display:none">AB</div>
+          </div>
+          <div class="code-card" aria-hidden="true">
+            <div class="dots"><i></i><i></i><i></i></div>
+<pre><span class="k">const</span> developer = {
+  name: <span class="s">"Abdelwahab"</span>,
+  role: <span class="s">"Full Stack"</span>,
+  skills: [<span class="s">"React"</span>, <span class="s">"Node.js"</span>,
+           <span class="s">"Python"</span>, <span class="s">"MySQL"</span>],
+  passion: <span class="s">"Build &amp; Create"</span>
+};</pre>
+          </div>
+          <div class="tech-strip" aria-hidden="true">
+            <img class="ti" src="assets/icons/tech/react-original.svg" alt="React" title="React" width="30" height="30" loading="lazy" decoding="async">
+            <img class="ti" src="assets/icons/tech/nodejs-original.svg" alt="Node.js" title="Node.js" width="30" height="30" loading="lazy" decoding="async">
+            <img class="ti" src="assets/icons/tech/python-original.svg" alt="Python" title="Python" width="30" height="30" loading="lazy" decoding="async">
+            <img class="ti" src="assets/icons/tech/mysql-original.svg" alt="MySQL" title="MySQL" width="30" height="30" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section class="about-hero" id="apropos">
+      <div class="container about-grid">
+        <div class="about-card reveal">
+          <div class="about-photo">
+            <!-- Remplace assets/img/portrait.webp par ta photo -->
+            <img src="assets/img/portrait-600.webp" srcset="assets/img/portrait-360.webp 360w, assets/img/portrait-600.webp 600w, assets/img/portrait.webp 830w" sizes="(min-width: 1024px) 380px, 300px" width="830" height="1040" loading="lazy" decoding="async" alt="Abdelwahab Al Barkan" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="photo-fallback" style="display:none">AB</div>
+          </div>
+          <span class="code-badge" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
+          <div class="yt-badge">
+            <i class="fa-brands fa-youtube"></i>
+            <div><strong>181K+</strong><span data-i18n="yt_subs">Abonnés sur YouTube</span></div>
+            <i class="fa-solid fa-chart-simple bars"></i>
+          </div>
+        </div>
+
+        <div class="about-body reveal">
+          <span class="pill"><i class="fa-regular fa-user"></i> <span data-i18n="about_title">À propos</span></span>
+          <h2>Abdelwahab <span class="accent">Al Barkan</span></h2>
+          <h3 data-i18n="brand_pos">Développeur Full Stack · Entrepreneur digital · Stratège en marketing digital</h3>
+          <span class="rule"></span>
+          <p data-i18n="about_p1">Développeur Full Stack avec un état d'esprit d'entrepreneur. J'ai bâti à partir de zéro une communauté YouTube de plus de 180 000 abonnés, travaillé dans le marketing digital, puis créé ma propre activité de services digitaux. Aujourd'hui, j'associe technologie, marketing et vision business pour livrer des projets digitaux qui performent.</p>
+          <p data-i18n="about_p2">J'ai obtenu une licence privée en Big Data, Cybersécurité et Intelligence Artificielle à l'Université Ibn Tofail de Kénitra (2025 – 2026), qui complète mon profil de développeur avec la donnée et la sécurité.</p>
+
+          <div class="feats">
+            <div class="feat"><i class="fa-solid fa-code"></i><span data-i18n="feat1">Développement Web</span></div>
+            <div class="feat"><i class="fa-solid fa-chart-line"></i><span data-i18n="feat2">Marketing Digital</span></div>
+            <div class="feat"><i class="fa-regular fa-circle-play"></i><span data-i18n="feat3">Création de Contenu</span></div>
+            <div class="feat"><i class="fa-solid fa-rocket"></i><span data-i18n="feat4">Gestion de Projet</span></div>
+          </div>
+
+          <div class="btns">
+            <a href="assets/CV.pdf" class="btn btn-primary" download><i class="fa-solid fa-download"></i> <span data-i18n="btn_dl">Télécharger mon CV</span></a>
+            <a href="#contact" class="btn btn-outline"><i class="fa-regular fa-paper-plane"></i> <span data-i18n="btn_contact">Me contacter</span></a>
+          </div>
+
+          <ul class="info-list">
+            <li><i class="fa-solid fa-location-dot"></i> <span data-i18n="addr">Centre Ville 123, Larache, Maroc</span></li>
+            <li><i class="fa-solid fa-phone"></i> <a href="tel:+212625218443">+212 625 218 443</a></li>
+            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:abdelwahabalbarkan2018@gmail.com">abdelwahabalbarkan2018@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARCOURS : PLUS QU'UN DÉVELOPPEUR ============ -->
+    <section class="journey" id="parcours">
+      <div class="container">
+        <div class="sk-head reveal">
+          <span class="pill"><i class="fa-solid fa-route" aria-hidden="true"></i> <span data-i18n="jr_pill">Mon parcours</span></span>
+          <h2><span data-i18n="jr_t1">Plus qu'un</span> <span class="accent" data-i18n="jr_t2">Développeur</span></h2>
+          <p class="jr-motto" data-i18n="jr_sub">La technologie est ma base. Le business est mon état d'esprit. La créativité est ma façon de construire.</p>
+          <span class="rule center"></span>
+        </div>
+
+        <!-- Histoire + citation -->
+        <div class="jr-intro">
+          <p class="jr-lead reveal" data-i18n="jr_intro">Je n'ai commencé ni avec un réseau, ni avec un budget, ni avec un plan. J'ai commencé avec une chaîne YouTube et l'envie d'apprendre en faisant. J'ai observé ce qui pousse les gens à cliquer, à regarder et à rester, testé des idées, commis des erreurs et ajusté. Cette chaîne a dépassé les 180 000 abonnés — et m'a appris comment fonctionnent réellement les audiences, l'attention et le business en ligne. Ces leçons m'ont mené vers des collaborations en marketing, puis vers la création de ma propre activité de services digitaux, et enfin vers une formation en développement full stack, big data, cybersécurité et IA.</p>
+          <figure class="jr-quote reveal">
+            <i class="fa-solid fa-quote-left" aria-hidden="true"></i>
+            <blockquote><p data-i18n="jr_quote">J'ai commencé avec rien, appris en faisant, échoué, rebondi, reconstruit, et je n'ai jamais cessé de progresser. Aujourd'hui, je vois chaque défi comme une occasion d'apprendre, de créer et de bâtir quelque chose qui a de la valeur.</p></blockquote>
+            <figcaption>— Abdelwahab Al Barkan</figcaption>
+          </figure>
+        </div>
+
+        <!-- Trois dimensions -->
+        <div class="pillars">
+          <article class="pillar reveal">
+            <span class="pl-num" aria-hidden="true">01</span>
+            <span class="pl-ico" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
+            <h3 data-i18n="pl1_t">Technologie</h3>
+            <p data-i18n="pl1_d">Concevoir des sites, des applications et des solutions digitales rapides, sécurisés et évolutifs.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pl-num" aria-hidden="true">02</span>
+            <span class="pl-ico" aria-hidden="true"><i class="fa-solid fa-chart-line"></i></span>
+            <h3 data-i18n="pl2_t">Marketing</h3>
+            <p data-i18n="pl2_d">Comprendre les audiences, concevoir des stratégies de croissance et transformer l'attention en clients.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pl-num" aria-hidden="true">03</span>
+            <span class="pl-ico" aria-hidden="true"><i class="fa-solid fa-lightbulb"></i></span>
+            <h3 data-i18n="pl3_t">Entrepreneuriat</h3>
+            <p data-i18n="pl3_d">Repérer les opportunités, structurer des services et transformer les idées en valeur business.</p>
+          </article>
+        </div>
+
+        <!-- Chiffres réels uniquement -->
+        <div class="jr-stats reveal">
+          <div><strong><span class="count" data-count="180">180</span>K+</strong><span data-i18n="js1">Abonnés YouTube, partis de zéro</span></div>
+          <div><strong><span class="count" data-count="70">70</span>%</strong><span data-i18n="js2">Taux de rétention de l'audience</span></div>
+          <div><strong>+<span class="count" data-count="30">30</span>%</strong><span data-i18n="js3">D'engagement — Huawei AppGallery</span></div>
+          <div><strong><span class="count" data-count="4">4</span></strong><span data-i18n="js4">Plateformes publicitaires : Meta, Google, TikTok, Snapchat</span></div>
+        </div>
+
+        <!-- Frise de l'évolution -->
+        <h3 class="jr-sub reveal" data-i18n="tl_title">L'évolution</h3>
+        <ol class="evo">
+          <li class="evo-step reveal">
+            <span class="evo-dot" aria-hidden="true"><i class="fa-brands fa-youtube"></i></span>
+            <div class="evo-card">
+              <span class="evo-meta"><span class="evo-num">01</span><span class="evo-when">2020</span></span>
+              <h4 data-i18n="ev1_t">La première vidéo</h4>
+              <p data-i18n="ev1_d">Lancement d'une chaîne YouTube à partir de zéro : tournage, montage, storytelling et SEO YouTube appris seul, par essais et erreurs.</p>
+            </div>
+          </li>
+          <li class="evo-step reveal">
+            <span class="evo-dot" aria-hidden="true"><i class="fa-solid fa-users"></i></span>
+            <div class="evo-card">
+              <span class="evo-meta"><span class="evo-num">02</span><span class="evo-when">2020 – 2022</span></span>
+              <h4 data-i18n="ev2_t">180K+ abonnés</h4>
+              <p data-i18n="ev2_d">Croissance de la chaîne au-delà de 180 000 abonnés avec 70 % de rétention, et apprentissage de la monétisation de l'intérieur.</p>
+            </div>
+          </li>
+          <li class="evo-step reveal">
+            <span class="evo-dot" aria-hidden="true"><i class="fa-solid fa-handshake"></i></span>
+            <div class="evo-card">
+              <span class="evo-meta"><span class="evo-num">03</span><span class="evo-when">2021 – 2022</span></span>
+              <h4 data-i18n="ev3_t">Collaborations avec des marques</h4>
+              <p data-i18n="ev3_d">Marketing digital pour Huawei AppGallery : promotion des offres sur les réseaux sociaux et +30 % d'engagement.</p>
+            </div>
+          </li>
+          <li class="evo-step reveal">
+            <span class="evo-dot" aria-hidden="true"><i class="fa-solid fa-bullhorn"></i></span>
+            <div class="evo-card">
+              <span class="evo-meta"><span class="evo-num">04</span></span>
+              <h4 data-i18n="ev4_t">Marketing &amp; expertise commerciale</h4>
+              <p data-i18n="ev4_d">Montée en compétences sur la publicité payante (Meta, Google, TikTok, Snapchat), la vente, la négociation et la relation client.</p>
+            </div>
+          </li>
+          <li class="evo-step reveal">
+            <span class="evo-dot" aria-hidden="true"><i class="fa-solid fa-briefcase"></i></span>
+            <div class="evo-card">
+              <span class="evo-meta"><span class="evo-num">05</span></span>
+              <h4 data-i18n="ev5_t">Ma propre activité de services digitaux</h4>
+              <p data-i18n="ev5_d">Transformer ces compétences en activité : comprendre les besoins des clients, construire des offres et livrer des solutions web et marketing.</p>
+            </div>
+          </li>
+          <li class="evo-step reveal">
+            <span class="evo-dot" aria-hidden="true"><i class="fa-solid fa-microchip"></i></span>
+            <div class="evo-card">
+              <span class="evo-meta"><span class="evo-num">06</span><span class="evo-when">2023 – 2026</span></span>
+              <h4 data-i18n="ev6_t">Technologie &amp; nouveaux écosystèmes</h4>
+              <p data-i18n="ev6_d">Formation de développeur full stack (ESTA Larache), licence Big Data, Cybersécurité &amp; IA (Université Ibn Tofail) et exploration de l'e-commerce, des produits digitaux et de la blockchain.</p>
+            </div>
+          </li>
+        </ol>
+
+        <!-- Domaines d'expertise (onglets) -->
+        <h3 class="jr-sub reveal" data-i18n="ex_title">Domaines d'expertise</h3>
+        <div class="xp-legend reveal">
+          <span class="lvl lvl-pro" data-i18n="lvl_pro">Expérience professionnelle</span><span class="lvl lvl-prac" data-i18n="lvl_prac">Pratique concrète</span><span class="lvl lvl-exp" data-i18n="lvl_exp">Domaine exploré</span>
+        </div>
+        <div class="xp reveal">
+          <div class="xp-tabs" role="tablist" aria-label="Expertise">
+            <button class="xp-tab" role="tab" type="button" id="xt-1" aria-controls="xp-1" aria-selected="true" tabindex="0"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i><span data-i18n="xp1_t">Marketing &amp; publicité payante</span></button>
+            <button class="xp-tab" role="tab" type="button" id="xt-2" aria-controls="xp-2" aria-selected="false" tabindex="-1"><i class="fa-brands fa-youtube" aria-hidden="true"></i><span data-i18n="xp2_t">Contenu &amp; audience</span></button>
+            <button class="xp-tab" role="tab" type="button" id="xt-3" aria-controls="xp-3" aria-selected="false" tabindex="-1"><i class="fa-solid fa-rocket" aria-hidden="true"></i><span data-i18n="xp3_t">Entrepreneuriat &amp; business</span></button>
+            <button class="xp-tab" role="tab" type="button" id="xt-4" aria-controls="xp-4" aria-selected="false" tabindex="-1"><i class="fa-solid fa-handshake" aria-hidden="true"></i><span data-i18n="xp4_t">Vente &amp; relation client</span></button>
+            <button class="xp-tab" role="tab" type="button" id="xt-5" aria-controls="xp-5" aria-selected="false" tabindex="-1"><i class="fa-solid fa-chess-knight" aria-hidden="true"></i><span data-i18n="xp5_t">Stratégie &amp; planification</span></button>
+            <button class="xp-tab" role="tab" type="button" id="xt-6" aria-controls="xp-6" aria-selected="false" tabindex="-1"><i class="fa-solid fa-microchip" aria-hidden="true"></i><span data-i18n="xp6_t">Technologie &amp; écosystèmes</span></button>
+          </div>
+          <div class="xp-panels">
+            <div class="xp-panel" role="tabpanel" id="xp-1" aria-labelledby="xt-1" tabindex="0">
+              <div class="xp-head">
+                <span class="xp-ico" aria-hidden="true"><i class="fa-solid fa-bullhorn"></i></span>
+                <div><h4 data-i18n="xp1_t">Marketing &amp; publicité payante</h4><span class="lvl lvl-pro" data-i18n="lvl_pro">Expérience professionnelle</span></div>
+              </div>
+              <p class="xp-desc" data-i18n="xp1_d">Planifier et piloter des campagnes sur les principaux écosystèmes publicitaires, avec un objectif clair : la bonne audience, le bon message et des résultats mesurables.</p>
+              <ul class="chips"><li>Meta Ads (Facebook &amp; Instagram)</li><li>Google Ads</li><li>TikTok Ads</li><li>Snapchat Ads</li><li data-i18n="c1_ig">Marketing Instagram</li><li data-i18n="c1_sm">Marketing des réseaux sociaux</li><li data-i18n="c1_tg">Ciblage d'audience</li><li data-i18n="c1_cp">Planification de campagnes</li><li data-i18n="c1_cm">Marketing de contenu</li><li data-i18n="c1_gs">Stratégies de croissance</li><li data-i18n="c1_an">Analyse marketing</li><li data-i18n="c1_co">Optimisation des conversions</li></ul>
+            </div>
+            <div class="xp-panel" role="tabpanel" id="xp-2" aria-labelledby="xt-2" tabindex="0" hidden>
+              <div class="xp-head">
+                <span class="xp-ico" aria-hidden="true"><i class="fa-brands fa-youtube"></i></span>
+                <div><h4 data-i18n="xp2_t">Contenu &amp; audience</h4><span class="lvl lvl-pro" data-i18n="lvl_pro">Expérience professionnelle</span></div>
+              </div>
+              <p class="xp-desc" data-i18n="xp2_d">Une communauté YouTube de plus de 180 000 abonnés bâtie à partir de zéro : une connaissance concrète de ce qui capte l'attention, et de ce qui la retient.</p>
+              <ul class="chips"><li data-i18n="c2_ch">Gestion de chaîne YouTube</li><li data-i18n="c2_ag">Croissance d'audience</li><li data-i18n="c2_ve">Montage vidéo</li><li>YouTube SEO</li><li data-i18n="c2_cs">Stratégie de contenu</li><li data-i18n="c2_rt">Rétention d'audience</li><li data-i18n="c2_mo">Monétisation</li><li data-i18n="c2_sc">Contenu pour les réseaux sociaux</li><li data-i18n="c2_bc">Collaborations avec des marques</li></ul>
+            </div>
+            <div class="xp-panel" role="tabpanel" id="xp-3" aria-labelledby="xt-3" tabindex="0" hidden>
+              <div class="xp-head">
+                <span class="xp-ico" aria-hidden="true"><i class="fa-solid fa-rocket"></i></span>
+                <div><h4 data-i18n="xp3_t">Entrepreneuriat &amp; business</h4><span class="lvl lvl-pro" data-i18n="lvl_pro">Expérience professionnelle</span></div>
+              </div>
+              <p class="xp-desc" data-i18n="xp3_d">Construire une activité de services digitaux à partir de zéro : repérer la demande, bâtir une offre autour d'elle et la rendre rentable.</p>
+              <ul class="chips"><li data-i18n="c3_bd">Création d'activités digitales</li><li data-i18n="c3_ds">Services digitaux</li><li data-i18n="c3_mo">Opportunités de marché</li><li data-i18n="c3_po">Positionnement d'offre</li><li data-i18n="c3_ca">Acquisition de clients</li><li data-i18n="c3_bv">Développement commercial</li><li data-i18n="c3_cs">Stratégie commerciale</li><li data-i18n="c3_dp">Monétisation de produits digitaux</li></ul>
+            </div>
+            <div class="xp-panel" role="tabpanel" id="xp-4" aria-labelledby="xt-4" tabindex="0" hidden>
+              <div class="xp-head">
+                <span class="xp-ico" aria-hidden="true"><i class="fa-solid fa-handshake"></i></span>
+                <div><h4 data-i18n="xp4_t">Vente &amp; relation client</h4><span class="lvl lvl-pro" data-i18n="lvl_pro">Expérience professionnelle</span></div>
+              </div>
+              <p class="xp-desc" data-i18n="xp4_d">Mon point fort : comprendre ce dont les gens ont réellement besoin, proposer la bonne solution et en expliquer clairement la valeur.</p>
+              <ul class="chips"><li data-i18n="c4_sn">Vente &amp; négociation</li><li data-i18n="c4_cn">Compréhension des besoins clients</li><li data-i18n="c4_bb">Comportement d'achat</li><li data-i18n="c4_vc">Communication de la valeur</li><li data-i18n="c4_cr">Gestion de la relation client</li><li data-i18n="c4_tr">Création de confiance</li></ul>
+            </div>
+            <div class="xp-panel" role="tabpanel" id="xp-5" aria-labelledby="xt-5" tabindex="0" hidden>
+              <div class="xp-head">
+                <span class="xp-ico" aria-hidden="true"><i class="fa-solid fa-chess-knight"></i></span>
+                <div><h4 data-i18n="xp5_t">Stratégie &amp; planification</h4><span class="lvl lvl-prac" data-i18n="lvl_prac">Pratique concrète</span></div>
+              </div>
+              <p class="xp-desc" data-i18n="xp5_d">Transformer des idées en plans d'action : étudier le marché, peser les risques et décider à partir des éléments disponibles.</p>
+              <ul class="chips"><li data-i18n="c5_sp">Planification stratégique</li><li data-i18n="c5_pp">Planification et exécution de projets</li><li data-i18n="c5_mr">Étude de marché</li><li data-i18n="c5_ca">Analyse concurrentielle</li><li data-i18n="c5_ps">Résolution de problèmes</li><li data-i18n="c5_oi">Identification d'opportunités</li><li data-i18n="c5_dm">Prise de décision</li><li data-i18n="c5_ra">Évaluation des risques</li><li data-i18n="c5_cp">Psychologie client</li><li data-i18n="c5_ip">De l'idée au plan d'action</li></ul>
+            </div>
+            <div class="xp-panel" role="tabpanel" id="xp-6" aria-labelledby="xt-6" tabindex="0" hidden>
+              <div class="xp-head">
+                <span class="xp-ico" aria-hidden="true"><i class="fa-solid fa-microchip"></i></span>
+                <div><h4 data-i18n="xp6_t">Technologie &amp; écosystèmes</h4></div>
+              </div>
+              <p class="xp-desc" data-i18n="xp6_d">Une base technique solide en développement web, complétée par une exploration concrète de plusieurs écosystèmes digitaux.</p>
+              <div class="chip-groups">
+                  <div><span class="lvl lvl-pro" data-i18n="lvl_train">Formation &amp; projets</span><ul class="chips"><li data-i18n="c6_fs">Développement web Full Stack</li></ul></div>
+                  <div><span class="lvl lvl-prac" data-i18n="lvl_prac">Pratique concrète</span><ul class="chips"><li>E-commerce</li><li>Trading</li><li data-i18n="c6_dp">Produits digitaux</li><li data-i18n="c6_bm">Modèles de business en ligne</li></ul></div>
+                  <div><span class="lvl lvl-exp" data-i18n="lvl_exp">Domaine exploré</span><ul class="chips"><li data-i18n="c6_cr">Écosystèmes crypto</li><li>Memecoins</li><li>NFTs</li><li>Play-to-Earn</li><li data-i18n="c6_bc">Opportunités liées à la blockchain</li></ul></div>
+                </div>
+                <p class="xp-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> <span data-i18n="xp6_note">Domaines explorés par curiosité et pour comprendre leur fonctionnement — il ne s'agit ni d'une expertise financière, ni de conseils en investissement.</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPÉTENCES ============ -->
+    <section class="skills-hero" id="competences">
+      <div class="container">
+        <div class="sk-head reveal">
+          <span class="pill"><i class="fa-solid fa-gear"></i> <span data-i18n="skills_pill">Mes Compétences</span></span>
+          <h2><span data-i18n="skills_t1">Compétences</span> <span class="accent" data-i18n="skills_t2">Techniques</span></h2>
+          <p data-i18n="skills_sub">Un ensemble de compétences solides en développement web, bases de données et outils modernes, pour créer des solutions digitales performantes et évolutives.</p>
+        </div>
+
+        <div class="sk-layout">
+          <div class="laptop art reveal"><img src="assets/img/skills-laptop.webp" alt="" width="635" height="510" loading="lazy" decoding="async"></div>
+
+          <div class="sk-rows">
+            <article class="sk-row reveal" style="--v:90">
+              <i class="cat-ico fa-solid fa-desktop"></i>
+              <div class="cat-txt"><h3 data-i18n="cat_front_t">Front-end</h3><p data-i18n="cat_front_d">Création d'interfaces modernes et responsives.</p></div>
+              <div class="techs"><img class="ti" src="assets/icons/tech/html5-original.svg" alt="HTML5" title="HTML5" width="30" height="30" loading="lazy" decoding="async"><img class="ti" src="assets/icons/tech/css3-original.svg" alt="CSS3" title="CSS3" width="30" height="30" loading="lazy" decoding="async"><img class="ti" src="assets/icons/tech/javascript-original.svg" alt="JavaScript" title="JavaScript" width="30" height="30" loading="lazy" decoding="async"><img class="ti" src="assets/icons/tech/react-original.svg" alt="React" title="React" width="30" height="30" loading="lazy" decoding="async"></div>
+              <div class="ring"><span>90%</span></div>
+            </article>
+            <article class="sk-row reveal" style="--v:85">
+              <i class="cat-ico fa-solid fa-server"></i>
+              <div class="cat-txt"><h3 data-i18n="cat_back_t">Back-end</h3><p data-i18n="cat_back_d">Développement d'APIs robustes et d'applications performantes.</p></div>
+              <div class="techs"><img class="ti" src="assets/icons/tech/nodejs-original.svg" alt="Node.js" title="Node.js" width="30" height="30" loading="lazy" decoding="async"><img class="ti" src="assets/icons/tech/python-original.svg" alt="Python" title="Python" width="30" height="30" loading="lazy" decoding="async"></div>
+              <div class="ring"><span>85%</span></div>
+            </article>
+            <article class="sk-row reveal" style="--v:90">
+              <i class="cat-ico fa-solid fa-database"></i>
+              <div class="cat-txt"><h3 data-i18n="sk_db">Bases de données</h3><p data-i18n="cat_db_d">Gestion et modélisation de données.</p></div>
+              <div class="techs"><span class="tech-name"><img class="ti" src="assets/icons/tech/mysql-original.svg" alt="MySQL" title="MySQL" width="30" height="30" loading="lazy" decoding="async"> MySQL</span><span class="tech-name"><img class="ti" src="assets/icons/tech/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="30" height="30" loading="lazy" decoding="async"> MongoDB</span></div>
+              <div class="ring"><span>90%</span></div>
+            </article>
+            <article class="sk-row reveal" style="--v:92">
+              <i class="cat-ico fa-solid fa-screwdriver-wrench"></i>
+              <div class="cat-txt"><h3 data-i18n="cat_tools_t">Outils &amp; Design</h3><p data-i18n="cat_tools_d">Outils de développement, collaboration et design UI/UX.</p></div>
+              <div class="techs"><img class="ti" src="assets/icons/tech/git-original.svg" alt="Git" title="Git" width="30" height="30" loading="lazy" decoding="async"><img class="ti ti-invert" src="assets/icons/tech/github-original.svg" alt="GitHub" title="GitHub" width="30" height="30" loading="lazy" decoding="async"><img class="ti" src="assets/icons/tech/vscode-original.svg" alt="VS Code" title="VS Code" width="30" height="30" loading="lazy" decoding="async"><img class="ti" src="assets/icons/tech/figma-original.svg" alt="Figma" title="Figma" width="30" height="30" loading="lazy" decoding="async"></div>
+              <div class="ring"><span>92%</span></div>
+            </article>
+
+            <div class="learning reveal">
+              <b data-i18n="sk_learning">Spécialisations</b>
+              <span class="badge"><i class="fa-solid fa-chart-column"></i> Big Data</span>
+              <span class="badge"><i class="fa-solid fa-user-shield"></i> <span data-i18n="sk_cyber">Cybersécurité</span></span>
+              <span class="badge"><i class="fa-solid fa-brain"></i> <span data-i18n="sk_ai">Intelligence Artificielle</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sk-stats reveal">
+          <div><i class="fa-solid fa-code"></i><strong>10+</strong><span data-i18n="st_proj">Projets Réalisés</span></div>
+          <div><i class="fa-solid fa-user-group"></i><strong>181K+</strong><span data-i18n="st_subs">Abonnés YouTube</span></div>
+          <div><i class="fa-solid fa-rocket"></i><strong>2+</strong><span data-i18n="st_exp">Années d'Expérience</span></div>
+          <div><i class="fa-solid fa-trophy"></i><strong>100%</strong><span data-i18n="st_res">Orienté Résultats</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FORMATION ============ -->
+    <section class="edu-hero" id="formation">
+      <div class="container">
+        <div class="sk-head reveal">
+          <span class="pill"><i class="fa-solid fa-graduation-cap"></i> <span data-i18n="edu_pill">Formation &amp; Diplômes</span></span>
+          <h2><span data-i18n="edu_t1">Mon Parcours de</span> <span class="accent" data-i18n="edu_t2">Formation</span></h2>
+          <p data-i18n="edu_sub">Un parcours académique et des certifications variées qui ont renforcé mes compétences techniques, digitales et stratégiques.</p>
+          <span class="rule center"></span>
+        </div>
+
+        <!-- Formation actuelle, mise en avant sous le titre -->
+        <div class="edu-feature reveal">
+          <span class="ef-ico"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+          <div class="ef-body">
+            <span class="now-tag"><i class="fa-solid fa-check" aria-hidden="true"></i><span data-i18n="edu_now">Dernier diplôme obtenu</span></span>
+            <h3 data-i18n="edu0_t">Licence privée : Big Data, Cybersécurité &amp; IA</h3>
+            <p data-i18n="u_ibt">Université Ibn Tofail — Kénitra</p>
+          </div>
+          <span class="date"><i class="fa-regular fa-calendar"></i> 2025 – 2026</span>
+        </div>
+
+        <div class="edu-layout">
+          <div class="books art reveal"><img src="assets/img/edu-books.webp" alt="" width="580" height="620" loading="lazy" decoding="async"></div>
+
+          <div class="edu-list">
+            <article class="edu-item current reveal">
+              <i class="e-ico fa-solid fa-shield-halved"></i>
+              <div><h3 data-i18n="edu0_t">Licence privée : Big Data, Cybersécurité &amp; IA</h3><p data-i18n="u_ibt">Université Ibn Tofail — Kénitra</p></div>
+              <span class="date"><i class="fa-regular fa-calendar"></i> 2025 – 2026</span>
+            </article>
+            <article class="edu-item reveal">
+              <i class="e-ico fa-solid fa-laptop-code"></i>
+              <div><h3 data-i18n="edu1_t">Technicien Spécialisé en Développement Full Stack</h3><p>ESTA Larache</p></div>
+              <span class="date"><i class="fa-regular fa-calendar"></i> 2023 – 2025</span>
+            </article>
+            <article class="edu-item reveal">
+              <i class="e-ico fa-solid fa-computer"></i>
+              <div><h3 data-i18n="edu2_t">Informatique Bureautique</h3><p data-i18n="u_martil">Martil</p></div>
+              <span class="date"><i class="fa-regular fa-calendar"></i> 2022 – 2023</span>
+            </article>
+            <article class="edu-item reveal">
+              <i class="e-ico fa-solid fa-building-columns"></i>
+              <div><h3 data-i18n="u_uae">Université Abdelmalek Essaâdi — Tétouan</h3><p data-i18n="edu5_t">1ère année Licence Sciences Économiques (non achevée)</p></div>
+              <span class="date"><i class="fa-regular fa-calendar"></i> 2022 – 2023</span>
+            </article>
+            <article class="edu-item reveal">
+              <i class="e-ico fa-solid fa-flask"></i>
+              <div><h3 data-i18n="edu3_t">Baccalauréat en Sciences Physiques</h3><p data-i18n="u_zoumi">Lycée Zoumi</p></div>
+              <span class="date"><i class="fa-regular fa-calendar"></i> 2021 – 2022</span>
+            </article>
+            <article class="edu-item reveal">
+              <i class="e-ico fa-brands fa-youtube yt"></i>
+              <div><h3 data-i18n="edu4_t">Certification YouTube</h3><p data-i18n="edu4_p">Gestion de chaîne 100K+ abonnés, stratégies de monétisation, SEO et croissance</p></div>
+              <span class="date"><i class="fa-regular fa-calendar"></i> 2020 – 2022</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPÉRIENCE ============ -->
+    <section class="exp-hero" id="experience">
+      <div class="container">
+        <div class="sk-head reveal">
+          <span class="pill"><i class="fa-solid fa-briefcase"></i> <span data-i18n="exp_pill">Expérience Professionnelle</span></span>
+          <h2><span data-i18n="exp_t1">Mon Expérience</span> <span class="accent" data-i18n="exp_t2">Professionnelle</span></h2>
+          <p data-i18n="exp_sub">Des expériences concrètes en marketing digital et en gestion de contenu, qui m'ont permis de développer des compétences techniques, créatives et stratégiques.</p>
+          <span class="rule center"></span>
+        </div>
+
+        <div class="exp-layout">
+          <div class="exp-deco art reveal"><img src="assets/img/exp-desk.webp" alt="" width="495" height="545" loading="lazy" decoding="async"></div>
+
+          <div class="exp-cards">
+            <article class="exp-card reveal" style="--v:30">
+              <div class="logo-box huawei"><span class="si si-huawei" role="img" aria-label="Huawei"></span><b>HUAWEI</b></div>
+              <div class="exp-main">
+                <h3><span data-i18n="exp1_t">Collaborateur Marketing Digital</span> — Huawei AppGallery</h3>
+                <span class="date"><i class="fa-regular fa-calendar"></i> 2021 – 2022</span>
+                <ul class="checks">
+                  <li data-i18n="exp1_a">Promotion ciblée des offres Huawei via les réseaux sociaux</li>
+                  <li data-i18n="exp1_b">Augmentation du taux d'engagement de 30% grâce à des stratégies de contenu optimisées</li>
+                </ul>
+              </div>
+              <div class="kpi"><i class="fa-solid fa-arrow-trend-up"></i><strong>+30%</strong><span data-i18n="kpi_eng">Taux d'engagement</span></div>
+            </article>
+
+            <article class="exp-card reveal" style="--v:70">
+              <div class="logo-box yt"><i class="fa-brands fa-youtube"></i><b>YouTube</b></div>
+              <div class="exp-main">
+                <h3><span data-i18n="exp2_t">Collaborateur Marketing Digital</span> — <span data-i18n="exp2_c">Chaîne personnelle</span></h3>
+                <span class="date"><i class="fa-regular fa-calendar"></i> 2020 – 2022</span>
+                <ul class="checks">
+                  <li data-i18n="exp2_a">Gestion complète de la chaîne (montage, SEO, monétisation)</li>
+                  <li data-i18n="exp2_b">Croissance à 180K+ abonnés avec un taux de rétention de 70%</li>
+                </ul>
+              </div>
+              <div class="kpi two">
+                <div><i class="fa-solid fa-user-group"></i><strong>180K+</strong><span data-i18n="kpi_subs">Abonnés</span></div>
+                <div class="ring"><span>70%</span></div>
+                <small data-i18n="kpi_ret">Taux de rétention</small>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="sk-stats reveal">
+          <div><i class="fa-solid fa-award"></i><strong>2+</strong><span data-i18n="st_exp">Années d'Expérience</span></div>
+          <div><i class="fa-solid fa-arrow-trend-up"></i><strong>+30%</strong><span data-i18n="ex_eng">Engagement (Huawei)</span></div>
+          <div><i class="fa-solid fa-user-group"></i><strong>180K+</strong><span data-i18n="st_subs">Abonnés YouTube</span></div>
+          <div><i class="fa-regular fa-circle-play"></i><strong>70%</strong><span data-i18n="kpi_ret">Taux de rétention</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETS ============ -->
+    <section class="proj-hero" id="projets">
+      <div class="container">
+        <div class="sk-head reveal">
+          <span class="pill"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> <span data-i18n="pj_pill">Projets</span></span>
+          <h2><span data-i18n="pj_t1">Mes Projets</span> <span class="accent" data-i18n="pj_t2">Réalisés</span></h2>
+          <p data-i18n="pj_sub">Une sélection de plateformes web full stack conçues et développées de A à Z, de l'architecture jusqu'à l'interface.</p>
+          <span class="rule center"></span>
+        </div>
+
+        <div class="proj-grid">
+          <!-- Projet 1 : projet phare -->
+          <article class="proj-card featured reveal">
+            <div class="proj-head">
+              <span class="proj-ico" aria-hidden="true"><i class="fa-solid fa-laptop-code"></i></span>
+              <div class="proj-meta">
+                <span class="feat-tag"><i class="fa-solid fa-star" aria-hidden="true"></i> <span data-i18n="pj_feat">Projet phare</span></span>
+                <span class="date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> <span data-i18n="pj1_date">Déc. 2025 – Juin 2026</span></span>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-main">
+                <h3>LUS E-Learning Platform</h3>
+                <p class="proj-org"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> <span data-i18n="u_ibt_short">Université Ibn Tofail</span></p>
+                <p class="proj-desc" data-i18n="pj1_d">Plateforme e-learning full stack moderne pour gérer des cours en ligne, des contenus pédagogiques, des quiz, la progression des étudiants et des tableaux de bord selon les rôles.</p>
+              </div>
+              <ul class="checks">
+                <li data-i18n="pj1_a">Espaces dédiés aux étudiants, formateurs et administrateurs</li>
+                <li data-i18n="pj1_b">Gestion des cours, quiz, résultats, suivi de progression, notifications et statistiques</li>
+                <li data-i18n="pj1_c">Authentification JWT, routes protégées, contrôle d'accès par rôle et API REST</li>
+                <li data-i18n="pj1_e">Temps réel, architecture propre, UI/UX responsive, sécurité et scalabilité</li>
+              </ul>
+            </div>
+            <ul class="proj-tags" aria-label="Technologies">
+              <li><img src="assets/icons/tech/react-original.svg" alt="" width="18" height="18" loading="lazy">React</li>
+              <li><img src="assets/icons/tech/nodejs-original.svg" alt="" width="18" height="18" loading="lazy">Node.js</li>
+              <li><img class="ti-invert" src="assets/icons/tech/express-original.svg" alt="" width="18" height="18" loading="lazy">Express.js</li>
+              <li><img src="assets/icons/tech/mongodb-original.svg" alt="" width="18" height="18" loading="lazy">MongoDB</li>
+              <li><i class="fa-solid fa-key" aria-hidden="true"></i>JWT</li>
+              <li><i class="fa-solid fa-plug" aria-hidden="true"></i>REST API</li>
+            </ul>
+          </article>
+
+          <!-- Projet 2 -->
+          <article class="proj-card reveal">
+            <div class="proj-head">
+              <span class="proj-ico" aria-hidden="true"><i class="fa-solid fa-ticket"></i></span>
+              <div class="proj-meta">
+                <span class="date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> <span data-i18n="pj2_date">Févr. 2025 – Juin 2025</span></span>
+              </div>
+            </div>
+            <h3 data-i18n="pj2_t">Plateforme de gestion de billets — Événements &amp; Concerts</h3>
+            <p class="proj-org"><i class="fa-solid fa-school" aria-hidden="true"></i> OFPPT</p>
+            <p class="proj-desc" data-i18n="pj2_d">Plateforme web de gestion de billets et d'événements : concerts, festivals et autres événements culturels.</p>
+            <ul class="checks">
+              <li data-i18n="pj2_a">Gestion des événements et des billets</li>
+              <li data-i18n="pj2_b">Interface web pensée pour l'utilisateur</li>
+              <li data-i18n="pj2_c">Gestion de la base de données</li>
+              <li data-i18n="pj2_e">Développement responsive et architecture du projet</li>
+            </ul>
+            <ul class="proj-tags" aria-label="Technologies">
+              <li><img src="assets/icons/tech/react-original.svg" alt="" width="18" height="18" loading="lazy">React</li>
+              <li><img class="ti-invert" src="assets/icons/tech/nextjs-original.svg" alt="" width="18" height="18" loading="lazy">Next.js</li>
+              <li><i class="fa-solid fa-database" aria-hidden="true"></i><span data-i18n="pj_tag_db">Base de données</span></li>
+              <li><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i>Responsive</li>
+            </ul>
+          </article>
+
+          <!-- Projet 3 -->
+          <article class="proj-card reveal">
+            <div class="proj-head">
+              <span class="proj-ico" aria-hidden="true"><i class="fa-solid fa-rocket"></i></span>
+              <div class="proj-meta">
+                <span class="date"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> <span data-i18n="pj3_type">Plateforme d'agence</span></span>
+              </div>
+            </div>
+            <h3 data-i18n="pj3_t">Fluxly Agency — Plateforme web</h3>
+            <p class="proj-org"><i class="fa-solid fa-globe" aria-hidden="true"></i> <span data-i18n="pj3_org">Création de sites &amp; solutions digitales</span></p>
+            <p class="proj-desc" data-i18n="pj3_d">Plateforme web moderne pour une agence, dédiée à la création de sites professionnels et aux solutions digitales.</p>
+            <ul class="checks">
+              <li data-i18n="pj3_a">Interfaces modernes et responsives, composants UI réutilisables</li>
+              <li data-i18n="pj3_b">Fonctionnalités frontend et backend, structures de site évolutives</li>
+              <li data-i18n="pj3_c">Performance, SEO, accessibilité et expérience utilisateur</li>
+              <li data-i18n="pj3_e">Animations, navigation et sections orientées conversion</li>
+            </ul>
+            <ul class="proj-tags" aria-label="Technologies">
+              <li><img src="assets/icons/tech/react-original.svg" alt="" width="18" height="18" loading="lazy">React</li>
+              <li><i class="fa-solid fa-layer-group" aria-hidden="true"></i>Full Stack</li>
+              <li><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i>SEO</li>
+              <li><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>UI/UX</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRADING & MARCHÉS FINANCIERS ============ -->
+    <section class="trading" id="trading">
+      <div class="container">
+        <div class="sk-head reveal">
+          <span class="pill"><i class="fa-solid fa-chart-line" aria-hidden="true"></i> <span data-i18n="tr_pill">Trading</span></span>
+          <h2><span data-i18n="tr_t1">Trading &amp;</span> <span class="accent" data-i18n="tr_t2">marchés financiers</span></h2>
+          <p class="jr-motto" data-i18n="tr_sub">Explorer les marchés financiers par la pratique, une exécution disciplinée et un apprentissage continu.</p>
+          <span class="rule center"></span>
+        </div>
+        <p class="tr-intro reveal" data-i18n="tr_intro">En parallèle de la technologie et du marketing, je participe à des programmes de prop firms : des comptes financés qui évaluent la gestion du risque et la régularité avant tout partage des gains. Les certificats ci-dessous sont délivrés par FundingPips et FTMO.</p>
+
+        <!-- Chiffres recopiés des certificats -->
+        <div class="tr-stats reveal">
+          <div><strong>$577.04</strong><span data-i18n="ts1">Récompenses documentées (FundingPips)</span></div>
+          <div><strong><span class="count" data-count="4">4</span></strong><span data-i18n="ts2">Récompenses de performance</span></div>
+          <div><strong><span class="count" data-count="3">3</span></strong><span data-i18n="ts3">Évaluations réussies (FundingPips &amp; FTMO)</span></div>
+          <div><strong>$5,000</strong><span data-i18n="ts4">Taille du compte · 2 Step Pro</span></div>
+        </div>
+
+        <!-- Galerie (clic = visionneuse plein écran) -->
+        <ul class="cert-grid">
+          <li class="cert reveal featured">
+            <button class="cert-thumb" type="button" data-cert="0" aria-haspopup="dialog">
+              <img src="assets/certs/thumbs/fundingpips-bronze-2026-06-05.webp" data-full="assets/certs/fundingpips-bronze-2026-06-05.png" alt="" width="420" height="596" loading="lazy" decoding="async">
+              <span class="cert-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+              <span class="sr-only" data-i18n="tr_view">Voir le certificat</span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-tag">FundingPips</span><span class="date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> <span data-i18n="ce1_date">5 juin 2026</span></span></div>
+              <h3 data-i18n="ce1_t">Certificat Bronze</h3>
+              <p data-i18n="ce1_d">Récompenses cumulées sur toute la période : 577,04 $.</p>
+            </div>
+          </li>
+          <li class="cert reveal">
+            <button class="cert-thumb" type="button" data-cert="1" aria-haspopup="dialog">
+              <img src="assets/certs/thumbs/fundingpips-reward-189-91-2026-06-05.webp" data-full="assets/certs/fundingpips-reward-189-91-2026-06-05.png" alt="" width="420" height="596" loading="lazy" decoding="async">
+              <span class="cert-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+              <span class="sr-only" data-i18n="tr_view">Voir le certificat</span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-tag">FundingPips</span><span class="date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> <span data-i18n="ce2_date">5 juin 2026</span></span></div>
+              <h3 data-i18n="ce2_t">Récompense de performance — $189.91</h3>
+              <p data-i18n="ce2_d">Compte 2 Step Pro de 5 000 $ · total cumulé : $577.04</p>
+            </div>
+          </li>
+          <li class="cert reveal">
+            <button class="cert-thumb" type="button" data-cert="2" aria-haspopup="dialog">
+              <img src="assets/certs/thumbs/fundingpips-reward-266-00-2026-05-25.webp" data-full="assets/certs/fundingpips-reward-266-00-2026-05-25.png" alt="" width="420" height="596" loading="lazy" decoding="async">
+              <span class="cert-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+              <span class="sr-only" data-i18n="tr_view">Voir le certificat</span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-tag">FundingPips</span><span class="date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> <span data-i18n="ce3_date">25 mai 2026</span></span></div>
+              <h3 data-i18n="ce3_t">Récompense de performance — $266.00</h3>
+              <p data-i18n="ce3_d">Compte 2 Step Pro de 5 000 $ · total cumulé : $387.13</p>
+            </div>
+          </li>
+          <li class="cert reveal">
+            <button class="cert-thumb" type="button" data-cert="3" aria-haspopup="dialog">
+              <img src="assets/certs/thumbs/fundingpips-reward-61-62-2026-05-18.webp" data-full="assets/certs/fundingpips-reward-61-62-2026-05-18.png" alt="" width="420" height="596" loading="lazy" decoding="async">
+              <span class="cert-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+              <span class="sr-only" data-i18n="tr_view">Voir le certificat</span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-tag">FundingPips</span><span class="date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> <span data-i18n="ce4_date">18 mai 2026</span></span></div>
+              <h3 data-i18n="ce4_t">Récompense de performance — $61.62</h3>
+              <p data-i18n="ce4_d">Compte 2 Step Pro de 5 000 $ · total cumulé : $121.13</p>
+            </div>
+          </li>
+          <li class="cert reveal">
+            <button class="cert-thumb" type="button" data-cert="4" aria-haspopup="dialog">
+              <img src="assets/certs/thumbs/ftmo-challenge-passed.webp" data-full="assets/certs/ftmo-challenge-passed.jpg" alt="" width="420" height="420" loading="lazy" decoding="async">
+              <span class="cert-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+              <span class="sr-only" data-i18n="tr_view">Voir le certificat</span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-tag">FTMO</span><span class="date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> <span data-i18n="ce8_date">11 mai 2026</span></span></div>
+              <h3 data-i18n="ce8_t">FTMO Challenge réussi</h3>
+              <p data-i18n="ce8_d">Objectif de profit atteint tout en respectant les limites de perte définies.</p>
+            </div>
+          </li>
+          <li class="cert reveal">
+            <button class="cert-thumb" type="button" data-cert="5" aria-haspopup="dialog">
+              <img src="assets/certs/thumbs/fundingpips-reward-59-51-2026-05-08.webp" data-full="assets/certs/fundingpips-reward-59-51-2026-05-08.png" alt="" width="420" height="596" loading="lazy" decoding="async">
+              <span class="cert-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+              <span class="sr-only" data-i18n="tr_view">Voir le certificat</span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-tag">FundingPips</span><span class="date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> <span data-i18n="ce5_date">8 mai 2026</span></span></div>
+              <h3 data-i18n="ce5_t">Récompense de performance — $59.51</h3>
+              <p data-i18n="ce5_d">Compte 2 Step Pro de 5 000 $ · total cumulé : $59.51</p>
+            </div>
+          </li>
+          <li class="cert reveal">
+            <button class="cert-thumb" type="button" data-cert="6" aria-haspopup="dialog">
+              <img src="assets/certs/thumbs/fundingpips-phase-1-2026-04-26.webp" data-full="assets/certs/fundingpips-phase-1-2026-04-26.webp" alt="" width="420" height="596" loading="lazy" decoding="async">
+              <span class="cert-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+              <span class="sr-only" data-i18n="tr_view">Voir le certificat</span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-tag">FundingPips</span><span class="date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> <span data-i18n="ce6_date">26 avr. 2026</span></span></div>
+              <h3 data-i18n="ce6_t">Phase Un — Étape d'évaluation</h3>
+              <p data-i18n="ce6_d">Certificat de réussite de la première phase.</p>
+            </div>
+          </li>
+          <li class="cert reveal">
+            <button class="cert-thumb" type="button" data-cert="7" aria-haspopup="dialog">
+              <img src="assets/certs/thumbs/fundingpips-phase-2-2026-04-15.webp" data-full="assets/certs/fundingpips-phase-2-2026-04-15.webp" alt="" width="420" height="596" loading="lazy" decoding="async">
+              <span class="cert-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+              <span class="sr-only" data-i18n="tr_view">Voir le certificat</span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-meta"><span class="cert-tag">FundingPips</span><span class="date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> <span data-i18n="ce7_date">15 avr. 2026</span></span></div>
+              <h3 data-i18n="ce7_t">Phase Deux — Étape d'évaluation</h3>
+              <p data-i18n="ce7_d">Certificat de réussite de la deuxième phase.</p>
+            </div>
+          </li>
+        </ul>
+
+        <p class="tr-disc reveal"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> <span data-i18n="tr_disc">Présenté comme une expérience pratique documentée. Je ne suis ni conseiller financier agréé ni gestionnaire d'investissement, et rien ici ne constitue un conseil en investissement. Le trading comporte des risques importants.</span></p>
+      </div>
+    </section>
+
+    <!-- ============ AU-DELÀ DE LA TECHNOLOGIE : ÉTAT D'ESPRIT ============ -->
+    <section class="mindset" id="mindset">
+      <div class="container">
+        <div class="sk-head reveal">
+          <span class="pill"><i class="fa-solid fa-compass" aria-hidden="true"></i> <span data-i18n="md_pill">Au-delà de la technologie</span></span>
+          <h2><span data-i18n="md_t1">L'état d'esprit derrière</span> <span class="accent" data-i18n="md_t2">tout ce que je construis</span></h2>
+          <p class="jr-motto" data-i18n="md_sub">Les défis ne m'arrêtent pas. Ils me poussent à penser autrement.</p>
+          <span class="rule center"></span>
+        </div>
+
+        <!-- 4 cartes dépliables -->
+        <div class="mind-cards">
+          <article class="mind-card reveal">
+            <span class="mc-num" aria-hidden="true">01</span>
+            <span class="mc-ico" aria-hidden="true"><i class="fa-solid fa-puzzle-piece"></i></span>
+            <h3 data-i18n="mc1_t">Problem Solver</h3>
+            <p class="mc-sub" data-i18n="mc1_s">Trouver des solutions concrètes à des défis complexes.</p>
+            <button class="mc-toggle" type="button" aria-expanded="false" aria-controls="mc-more-1">
+              <span data-i18n="mc_more">Comment ça se traduit</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </button>
+            <div class="mc-more" id="mc-more-1">
+              <ul class="checks">
+                <li data-i18n="mc1_a">Je cherche des solutions plutôt que de m'arrêter aux obstacles.</li>
+                <li data-i18n="mc1_b">Je découpe les situations complexes en problèmes plus petits et maîtrisables.</li>
+                <li data-i18n="mc1_c">J'essaie plusieurs approches jusqu'à trouver celle qui fonctionne en pratique.</li>
+                <li data-i18n="mc1_d">Je vois chaque problème comme une occasion d'améliorer et d'innover.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="mind-card reveal">
+            <span class="mc-num" aria-hidden="true">02</span>
+            <span class="mc-ico" aria-hidden="true"><i class="fa-solid fa-chess"></i></span>
+            <h3 data-i18n="mc2_t">Strategic Thinker</h3>
+            <p class="mc-sub" data-i18n="mc2_s">Analyser les situations et planifier la bonne approche.</p>
+            <button class="mc-toggle" type="button" aria-expanded="false" aria-controls="mc-more-2">
+              <span data-i18n="mc_more">Comment ça se traduit</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </button>
+            <div class="mc-more" id="mc-more-2">
+              <ul class="checks">
+                <li data-i18n="mc2_a">Je cherche à comprendre la vue d'ensemble avant de décider.</li>
+                <li data-i18n="mc2_b">J'analyse la situation, je fixe les priorités et je planifie des étapes concrètes.</li>
+                <li data-i18n="mc2_c">Je prête attention aux besoins, aux comportements et aux motivations des gens.</li>
+                <li data-i18n="mc2_d">Je repère des opportunités là où d'autres ne voient que des difficultés.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="mind-card reveal">
+            <span class="mc-num" aria-hidden="true">03</span>
+            <span class="mc-ico" aria-hidden="true"><i class="fa-solid fa-bolt"></i></span>
+            <h3 data-i18n="mc3_t">Fast Learner</h3>
+            <p class="mc-sub" data-i18n="mc3_s">S'adapter vite et maîtriser des technologies et des secteurs nouveaux.</p>
+            <button class="mc-toggle" type="button" aria-expanded="false" aria-controls="mc-more-3">
+              <span data-i18n="mc_more">Comment ça se traduit</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </button>
+            <div class="mc-more" id="mc-more-3">
+              <ul class="checks">
+                <li data-i18n="mc3_a">Face à l'inconnu, je me renseigne, j'expérimente et j'apprends par moi-même.</li>
+                <li data-i18n="mc3_b">Partir de zéro et apprendre par l'expérience ne me fait pas peur.</li>
+                <li data-i18n="mc3_c">Je suis passé de la création de contenu au marketing, à la vente puis au développement logiciel.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="mind-card reveal">
+            <span class="mc-num" aria-hidden="true">04</span>
+            <span class="mc-ico" aria-hidden="true"><i class="fa-solid fa-mountain-sun"></i></span>
+            <h3 data-i18n="mc4_t">Resilient Entrepreneur</h3>
+            <p class="mc-sub" data-i18n="mc4_s">Transformer les revers en leçons et en opportunités.</p>
+            <button class="mc-toggle" type="button" aria-expanded="false" aria-controls="mc-more-4">
+              <span data-i18n="mc_more">Comment ça se traduit</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </button>
+            <div class="mc-more" id="mc-more-4">
+              <ul class="checks">
+                <li data-i18n="mc4_a">Je n'abandonne pas facilement quand les choses se compliquent.</li>
+                <li data-i18n="mc4_b">J'ai connu des revers, je me suis adapté, j'ai reconstruit et j'ai continué à avancer.</li>
+                <li data-i18n="mc4_c">Je crois que des efforts constants et une exécution intelligente peuvent changer les résultats.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Philosophie personnelle -->
+        <figure class="philosophy reveal">
+          <span class="ph-ico" aria-hidden="true"><i class="fa-solid fa-quote-left"></i></span>
+          <div>
+            <figcaption data-i18n="ph_label">Ma philosophie</figcaption>
+            <blockquote><p data-i18n="ph_quote">Je ne crois pas que chaque problème ait une solution facile, mais je crois que chaque défi mérite un état d'esprit tourné vers la solution. Quand je ne sais pas faire quelque chose, j'apprends, je cherche, j'expérimente et je trouve un chemin pour avancer.</p></blockquote>
+            <span class="ph-sign">— Abdelwahab Al Barkan</span>
+          </div>
+        </figure>
+
+        <!-- Qualités complémentaires -->
+        <h3 class="jr-sub reveal" data-i18n="q_title">Les qualités que j'apporte à chaque projet</h3>
+        <div class="traits">
+          <article class="trait reveal">
+            <span class="tr-ico" aria-hidden="true"><i class="fa-solid fa-lightbulb"></i></span>
+            <h3 data-i18n="tr4_t">Esprit entrepreneurial</h3>
+            <p data-i18n="tr4_d">Je vois dans chaque problème un service, un produit ou une amélioration possible.</p>
+          </article>
+          <article class="trait reveal">
+            <span class="tr-ico" aria-hidden="true"><i class="fa-solid fa-shuffle"></i></span>
+            <h3 data-i18n="tr5_t">Adaptabilité</h3>
+            <p data-i18n="tr5_d">Passer du contenu au marketing, de la vente au code m'a appris à m'approprier vite de nouveaux contextes.</p>
+          </article>
+          <article class="trait reveal">
+            <span class="tr-ico" aria-hidden="true"><i class="fa-solid fa-chart-line"></i></span>
+            <h3 data-i18n="tr6_t">Sens commercial</h3>
+            <p data-i18n="tr6_d">Je garde l'objectif business en vue : la valeur créée, le coût et le retour.</p>
+          </article>
+          <article class="trait reveal">
+            <span class="tr-ico" aria-hidden="true"><i class="fa-solid fa-people-group"></i></span>
+            <h3 data-i18n="tr7_t">Compréhension des gens</h3>
+            <p data-i18n="tr7_d">Des années de travail avec une audience m'ont rendu attentif à ce que les gens veulent et à la façon dont ils décident.</p>
+          </article>
+          <article class="trait reveal">
+            <span class="tr-ico" aria-hidden="true"><i class="fa-solid fa-bullseye"></i></span>
+            <h3 data-i18n="tr11_t">Orienté résultats</h3>
+            <p data-i18n="tr11_d">Je juge mon travail à son impact, pas au temps passé dessus.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LANGUES & CENTRES D'INTÉRÊT ============ -->
+    <section class="li-hero" id="langues">
+      <div class="container li-grid">
+
+        <div class="li-col">
+          <div class="sk-head reveal">
+            <span class="pill"><i class="fa-solid fa-globe"></i> <span data-i18n="langs_title">Langues</span></span>
+            <h2><span data-i18n="lg_t1">Mes</span> <span class="accent" data-i18n="lg_t2">Langues</span></h2>
+            <p data-i18n="lg_sub">Je maîtrise plusieurs langues, ce qui me permet de travailler sur des projets internationaux et de collaborer avec des clients de différents pays.</p>
+            <span class="rule center"></span>
+          </div>
+          <div class="lg-list">
+            <div class="lg-row reveal"><img class="flag" src="assets/icons/flags/ma-w80.png" alt="Maroc" width="52" height="36" loading="lazy" decoding="async"><div class="lg-info"><b data-i18n="lang_ar">Arabe</b><em data-i18n="lang_ar_l">Natif</em></div><strong>100%</strong><div class="bar-track"><div class="bar-fill" data-level="100"></div></div></div>
+            <div class="lg-row reveal"><img class="flag" src="assets/icons/flags/fr-w80.png" alt="France" width="52" height="36" loading="lazy" decoding="async"><div class="lg-info"><b data-i18n="lang_fr">Français</b><em data-i18n="lang_fr_l">Courant</em></div><strong>90%</strong><div class="bar-track"><div class="bar-fill" data-level="90"></div></div></div>
+            <div class="lg-row reveal"><img class="flag" src="assets/icons/flags/gb-w80.png" alt="Royaume-Uni" width="52" height="36" loading="lazy" decoding="async"><div class="lg-info"><b data-i18n="lang_en">Anglais</b><em data-i18n="lang_en_l">Professionnel</em></div><strong>85%</strong><div class="bar-track"><div class="bar-fill" data-level="85"></div></div></div>
+          </div>
+          <div class="lang-books art reveal"><img src="assets/img/lang-books.webp" alt="" width="610" height="270" loading="lazy" decoding="async"></div>
+        </div>
+
+        <div class="li-col">
+          <div class="sk-head reveal">
+            <span class="pill"><i class="fa-regular fa-heart"></i> <span data-i18n="int_title">Centres d'intérêt</span></span>
+            <h2><span data-i18n="int_t1">Mes Centres</span> <span class="accent" data-i18n="int_t2">d'Intérêt</span></h2>
+            <p data-i18n="int_sub">Des passions qui nourrissent ma créativité, ma productivité et mon équilibre au quotidien.</p>
+            <span class="rule center"></span>
+          </div>
+          <div class="int-list">
+            <article class="int-card reveal">
+              <div class="int-pic" style="background-image:url(assets/img/int-photo.webp)"></div>
+              <div><h3><i class="fa-solid fa-camera"></i> <span data-i18n="int1">Photographie numérique</span></h3><p data-i18n="int1_d">Passionné par la capture de moments uniques et la création de visuels créatifs.</p></div>
+            </article>
+            <article class="int-card reveal">
+              <div class="int-pic" style="background-image:url(assets/img/int-tech.webp)"></div>
+              <div><h3><i class="fa-solid fa-microchip"></i> <span data-i18n="int2">Veille technologique</span></h3><p data-i18n="int2_d">Suivi des dernières tendances du web, de l'IA et des nouvelles technologies.</p></div>
+            </article>
+            <article class="int-card reveal">
+              <div class="int-pic" style="background-image:url(assets/img/int-sport.webp)"></div>
+              <div><h3><i class="fa-solid fa-futbol"></i> <span data-i18n="int3">Sports (Football)</span></h3><p data-i18n="int3_d">Passionné de football, que je pratique en compétition pour l'esprit d'équipe, le défi et la performance.</p></div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="ct-hero" id="contact">
+      <div class="container">
+        <div class="sk-head reveal">
+          <span class="pill"><i class="fa-regular fa-paper-plane"></i> <span data-i18n="ct_pill">Me Contacter</span></span>
+          <h2><span data-i18n="ct_t1">Restons en</span> <span class="accent" data-i18n="ct_t2">Contact</span></h2>
+          <p data-i18n="ct_sub">Vous avez un projet, une opportunité de collaboration ou une question ? N'hésitez pas à me contacter, je vous répondrai dans les plus brefs délais.</p>
+          <span class="rule center"></span>
+        </div>
+
+        <div class="ct-grid">
+          <div class="ct-info">
+            <div class="ct-item reveal"><span class="ct-ico"><i class="fa-solid fa-location-dot"></i></span><div><b data-i18n="ct_addr">Adresse</b><span data-i18n="addr">Centre Ville 123, Larache, Maroc</span></div></div>
+            <a class="ct-item reveal" href="tel:+212625218443"><span class="ct-ico"><i class="fa-solid fa-phone"></i></span><div><b data-i18n="ct_tel">Téléphone</b><span>+212 625 218 443</span></div></a>
+            <a class="ct-item reveal" href="mailto:abdelwahabalbarkan2018@gmail.com"><span class="ct-ico"><i class="fa-regular fa-envelope"></i></span><div><b data-i18n="ct_mail">Email</b><span>abdelwahabalbarkan2018@gmail.com</span></div></a>
+
+            <p class="follow reveal"><i class="fa-solid fa-share-nodes"></i> <span data-i18n="ct_follow">Suivez-moi sur les réseaux</span></p>
+            <div class="ct-socials reveal">
+              <!-- Remplace # par tes vrais liens -->
+              <a href="#" target="_blank" rel="noopener" aria-label="YouTube" class="yt"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#" target="_blank" rel="noopener" aria-label="Instagram" class="ig"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn" class="in"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" target="_blank" rel="noopener" aria-label="GitHub" class="gh"><i class="fa-brands fa-github"></i></a>
+              <a href="#" target="_blank" rel="noopener" aria-label="TikTok" class="tt"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+          </div>
+
+          <form class="ct-form reveal" id="form">
+            <h3><i class="fa-regular fa-comment-dots"></i> <span data-i18n="ct_form">Envoyez-moi un message</span></h3>
+            <div class="row2">
+              <label class="field"><i class="fa-regular fa-user"></i><input type="text" name="name" placeholder="Votre nom" data-i18n-ph="ph_name" aria-label="Nom" required></label>
+              <label class="field"><i class="fa-regular fa-envelope"></i><input type="email" name="email" placeholder="Votre email" data-i18n-ph="ph_email" aria-label="Email" required></label>
+            </div>
+            <label class="field"><i class="fa-solid fa-tag"></i><input type="text" name="subject" placeholder="Sujet" data-i18n-ph="ph_subject" aria-label="Sujet" required></label>
+            <label class="field area"><i class="fa-solid fa-pen"></i><textarea name="message" rows="4" placeholder="Votre message..." data-i18n-ph="ph_msg" aria-label="Message" required></textarea></label>
+            <button type="submit" class="btn btn-primary"><i class="fa-regular fa-paper-plane"></i> <span data-i18n="f_send">Envoyer le message</span></button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <!-- Bannière d'appel à l'action -->
+      <div class="cta reveal">
+        <div class="cta-text">
+          <span class="pill"><i class="fa-solid fa-rocket"></i> <span data-i18n="cta_pill">Un projet en tête ?</span></span>
+          <h2><span data-i18n="cta_t1">Travaillons</span> <em class="accent" data-i18n="cta_t2">Ensemble !</em></h2>
+          <p data-i18n="cta_p">Vous avez une idée, un projet web, une stratégie digitale ou besoin d'un développeur Full Stack ? Discutons-en et transformons votre idée en une solution réelle et performante.</p>
+          <div class="btns">
+            <a href="#contact" class="btn btn-primary"><i class="fa-regular fa-paper-plane"></i> <span data-i18n="btn_contact">Me contacter</span></a>
+            <a href="assets/CV.pdf" class="btn btn-outline" download><i class="fa-solid fa-download"></i> <span data-i18n="btn_dl">Télécharger mon CV</span></a>
+          </div>
+        </div>
+        <div class="cta-visual art"><img src="assets/img/cta-laptop.webp" alt="" width="660" height="333" loading="lazy" decoding="async"></div>
+      </div>
+
+      <!-- Colonnes -->
+      <div class="ft-cols">
+        <div class="ft-brand">
+          <a href="#accueil" class="ft-logo"><span class="mono">AB</span><span>Abdelwahab<br>Al Barkan<small data-i18n="ft_role">Développeur Full Stack</small></span></a>
+          <p data-i18n="ft_bio">Développeur Full Stack passionné, spécialisé dans la création de sites web dynamiques et optimisés, avec une forte expertise en marketing digital et en gestion de contenu.</p>
+          <div class="ct-socials">
+            <!-- Remplace # par tes vrais liens -->
+            <a href="#" target="_blank" rel="noopener" aria-label="YouTube" class="yt"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="Instagram" class="ig"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn" class="in"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="GitHub" class="gh"><i class="fa-brands fa-github"></i></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="TikTok" class="tt"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h3><i class="fa-solid fa-link"></i> <span data-i18n="ft_links">Liens Rapides</span></h3>
+          <ul class="ft-links">
+            <li><a href="#accueil" data-i18n="nav_home">Accueil</a></li>
+            <li><a href="#apropos" data-i18n="nav_about">À propos</a></li>
+          <li><a href="#parcours" data-i18n="nav_jr">Parcours</a></li>
+            <li><a href="#competences" data-i18n="nav_skills">Compétences</a></li>
+            <li><a href="#formation" data-i18n="nav_edu">Formation</a></li>
+            <li><a href="#experience" data-i18n="nav_exp">Expérience</a></li>
+            <li><a href="#projets" data-i18n="nav_proj">Projets</a></li>
+            <li><a href="#trading" data-i18n="nav_tr">Trading</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3><i class="fa-solid fa-code"></i> <span data-i18n="ft_services">Mes Services</span></h3>
+          <ul class="ft-services">
+            <li><i class="fa-solid fa-laptop"></i> <span data-i18n="sv1">Développement Web</span></li>
+            <li><i class="fa-solid fa-layer-group"></i> <span data-i18n="sv2">Applications Web</span></li>
+            <li><i class="fa-solid fa-bullhorn"></i> <span data-i18n="sv3">Marketing Digital</span></li>
+            <li><i class="fa-brands fa-youtube"></i> <span data-i18n="sv4">Gestion de Chaîne YouTube</span></li>
+            <li><i class="fa-solid fa-chart-simple"></i> <span data-i18n="sv5">Conseil &amp; Stratégie Digitale</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3><i class="fa-solid fa-headset"></i> <span data-i18n="nav_contact">Contact</span></h3>
+          <ul class="ft-services">
+            <li><i class="fa-solid fa-location-dot"></i> <span data-i18n="addr">Centre Ville 123, Larache, Maroc</span></li>
+            <li><i class="fa-solid fa-phone"></i> <a href="tel:+212625218443">+212 625 218 443</a></li>
+            <li><i class="fa-regular fa-envelope"></i> <a href="mailto:abdelwahabalbarkan2018@gmail.com">abdelwahabalbarkan2018@gmail.com</a></li>
+          </ul>
+          <span class="avail"><i></i> <span data-i18n="avail">Disponible pour de nouveaux projets</span></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Vue de Larache -->
+    <div class="larache"><img src="assets/img/larache.webp" alt="Larache, Maroc" width="790" height="136" loading="lazy" decoding="async"><span class="city-badge"><i class="fa-solid fa-location-dot"></i> <span data-i18n="city">Larache, Maroc</span> <img src="assets/icons/flags/ma-w40.png" alt="" width="22" height="15" loading="lazy" decoding="async"></span></div>
+
+    <div class="ft-bottom">
+      <div class="container ft-bar">
+        <p>© <span id="year"></span> Abdelwahab Al Barkan. <span data-i18n="rights">Tous droits réservés.</span></p>
+        <p class="legal-links"><a href="#" data-legal data-i18n="legal">Mentions légales</a> | <a href="#" data-legal data-i18n="privacy">Politique de confidentialité</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mentions légales & confidentialité -->
+  <dialog id="legal" class="legal">
+    <h3 data-i18n="legal">Mentions légales</h3>
+    <p data-i18n-html="lg_editor"><b>Éditeur :</b> Abdelwahab Al Barkan, Centre Ville 123, Larache, Maroc — <a href="mailto:abdelwahabalbarkan2018@gmail.com">abdelwahabalbarkan2018@gmail.com</a></p>
+    <p data-i18n-html="lg_host"><b>Hébergement :</b> <!-- À compléter : GitHub Pages ou Netlify --> à compléter.</p>
+    <h3 data-i18n="privacy">Politique de confidentialité</h3>
+    <p data-i18n="lg_privacy">Ce site ne collecte ni ne stocke aucune donnée personnelle. Le formulaire de contact ouvre simplement votre messagerie pour m'envoyer un email. Les préférences de thème et de langue sont enregistrées uniquement dans votre navigateur.</p>
+    <form method="dialog"><button class="btn btn-primary">OK</button></form>
+  </dialog>
+
+
+  <!-- Visionneuse des certificats -->
+  <dialog id="lightbox" class="lightbox" aria-labelledby="lbTitle">
+    <div class="lb-top">
+      <p class="lb-title" id="lbTitle"></p>
+      <span class="lb-count" id="lbCount"></span>
+      <button class="lb-btn" id="lbClose" type="button" aria-label="Fermer" data-i18n-aria="lb_close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    </div>
+    <figure class="lb-figure">
+      <img id="lbImg" src="" alt="">
+    </figure>
+    <button class="lb-btn lb-nav lb-prev" id="lbPrev" type="button" aria-label="Certificat précédent" data-i18n-aria="lb_prev"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+    <button class="lb-btn lb-nav lb-next" id="lbNext" type="button" aria-label="Certificat suivant" data-i18n-aria="lb_next"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+  </dialog>
+
+  <button id="toTop" class="to-top" aria-label="Haut de page"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

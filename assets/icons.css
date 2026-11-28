@@ -1,0 +1,94 @@
+/* Font Awesome Free 6.5.1 (icônes : CC BY 4.0, police : SIL OFL 1.1) — https://fontawesome.com/license/free
+   Sous-ensemble généré automatiquement : uniquement les 85 icônes utilisées par le site. */
+@font-face{font-family:"Font Awesome 6 Free";font-style:normal;font-weight:900;font-display:block;src:url("fonts/fa-solid-900.woff2") format("woff2")}
+@font-face{font-family:"Font Awesome 6 Free";font-style:normal;font-weight:400;font-display:block;src:url("fonts/fa-regular-400.woff2") format("woff2")}
+@font-face{font-family:"Font Awesome 6 Brands";font-style:normal;font-weight:400;font-display:block;src:url("fonts/fa-brands-400.woff2") format("woff2")}
+.fa-solid,.fa-regular,.fa-brands{-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased;display:var(--fa-display,inline-block);font-style:normal;font-variant:normal;line-height:1;text-rendering:auto}
+.fa-solid{font-family:"Font Awesome 6 Free";font-weight:900}
+.fa-regular{font-family:"Font Awesome 6 Free";font-weight:400}
+.fa-brands{font-family:"Font Awesome 6 Brands";font-weight:400}
+.fa-arrow-right::before{content:"\f061"}
+.fa-arrow-trend-up::before{content:"\e098"}
+.fa-arrow-up::before{content:"\f062"}
+.fa-award::before{content:"\f559"}
+.fa-bolt::before{content:"\f0e7"}
+.fa-brain::before{content:"\f5dc"}
+.fa-briefcase::before{content:"\f0b1"}
+.fa-building-columns::before{content:"\f19c"}
+.fa-bullhorn::before{content:"\f0a1"}
+.fa-bullseye::before{content:"\f140"}
+.fa-calendar::before{content:"\f133"}
+.fa-camera::before{content:"\f030"}
+.fa-chart-column::before{content:"\e0e3"}
+.fa-chart-line::before{content:"\f201"}
+.fa-chart-simple::before{content:"\e473"}
+.fa-check::before{content:"\f00c"}
+.fa-chess::before{content:"\f439"}
+.fa-chess-knight::before{content:"\f441"}
+.fa-chevron-down::before{content:"\f078"}
+.fa-chevron-left::before{content:"\f053"}
+.fa-chevron-right::before{content:"\f054"}
+.fa-circle-info::before{content:"\f05a"}
+.fa-circle-play::before{content:"\f144"}
+.fa-code::before{content:"\f121"}
+.fa-comment-dots::before{content:"\f4ad"}
+.fa-compass::before{content:"\f14e"}
+.fa-computer::before{content:"\e4e5"}
+.fa-database::before{content:"\f1c0"}
+.fa-desktop::before{content:"\f390"}
+.fa-diagram-project::before{content:"\f542"}
+.fa-download::before{content:"\f019"}
+.fa-envelope::before{content:"\f0e0"}
+.fa-expand::before{content:"\f065"}
+.fa-flask::before{content:"\f0c3"}
+.fa-futbol::before{content:"\f1e3"}
+.fa-gear::before{content:"\f013"}
+.fa-github::before{content:"\f09b"}
+.fa-globe::before{content:"\f0ac"}
+.fa-graduation-cap::before{content:"\f19d"}
+.fa-hand::before{content:"\f256"}
+.fa-handshake::before{content:"\f2b5"}
+.fa-headset::before{content:"\f590"}
+.fa-heart::before{content:"\f004"}
+.fa-instagram::before{content:"\f16d"}
+.fa-key::before{content:"\f084"}
+.fa-laptop::before{content:"\f109"}
+.fa-laptop-code::before{content:"\f5fc"}
+.fa-layer-group::before{content:"\f5fd"}
+.fa-lightbulb::before{content:"\f0eb"}
+.fa-link::before{content:"\f0c1"}
+.fa-linkedin-in::before{content:"\f0e1"}
+.fa-location-dot::before{content:"\f3c5"}
+.fa-magnifying-glass-chart::before{content:"\e522"}
+.fa-microchip::before{content:"\f2db"}
+.fa-mobile-screen::before{content:"\f3cf"}
+.fa-moon::before{content:"\f186"}
+.fa-mountain-sun::before{content:"\e52f"}
+.fa-paper-plane::before{content:"\f1d8"}
+.fa-pen::before{content:"\f304"}
+.fa-people-group::before{content:"\e533"}
+.fa-phone::before{content:"\f095"}
+.fa-plug::before{content:"\f1e6"}
+.fa-puzzle-piece::before{content:"\f12e"}
+.fa-quote-left::before{content:"\f10d"}
+.fa-rocket::before{content:"\f135"}
+.fa-route::before{content:"\f4d7"}
+.fa-school::before{content:"\f549"}
+.fa-screwdriver-wrench::before{content:"\f7d9"}
+.fa-server::before{content:"\f233"}
+.fa-share-nodes::before{content:"\f1e0"}
+.fa-shield-halved::before{content:"\f3ed"}
+.fa-shuffle::before{content:"\f074"}
+.fa-star::before{content:"\f005"}
+.fa-sun::before{content:"\f185"}
+.fa-tag::before{content:"\f02b"}
+.fa-ticket::before{content:"\f145"}
+.fa-tiktok::before{content:"\e07b"}
+.fa-trophy::before{content:"\f091"}
+.fa-user::before{content:"\f007"}
+.fa-user-group::before{content:"\f500"}
+.fa-user-shield::before{content:"\f505"}
+.fa-users::before{content:"\f0c0"}
+.fa-wand-magic-sparkles::before{content:"\e2ca"}
+.fa-xmark::before{content:"\f00d"}
+.fa-youtube::before{content:"\f167"}
