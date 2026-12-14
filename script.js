@@ -227,24 +227,38 @@
     requestAnimationFrame(step);
   }
 
-  /* ---------- Visionneuse des certificats ---------- */
+  /* ---------- Visionneuse (certificats et captures de projets) ---------- */
   const lb = $('#lightbox'), lbImg = $('#lbImg'), certs = $$('.cert');
-  let lbIndex = 0, lbOpener = null;
+  let lbItems = [], lbIndex = 0, lbOpener = null;
   function showCert(i) {
-    lbIndex = (i + certs.length) % certs.length;
-    const card = certs[lbIndex], img = card.querySelector('img');
-    lbImg.src = img.dataset.full || img.getAttribute('src');   // certificat d'origine (intact), pas la miniature
-    lbImg.alt = img.alt;
-    $('#lbTitle').textContent = card.querySelector('h3').textContent + ' · ' + card.querySelector('[data-i18n$="_date"]').textContent;
-    $('#lbCount').textContent = `${lbIndex + 1} / ${certs.length}`;
+    lbIndex = (i + lbItems.length) % lbItems.length;
+    const it = lbItems[lbIndex];
+    lbImg.src = it.src;              // image d'origine (intacte), pas la miniature
+    lbImg.alt = it.alt;
+    $('#lbTitle').textContent = it.title;
+    $('#lbCount').textContent = `${lbIndex + 1} / ${lbItems.length}`;
     lbImg.style.animation = 'none'; void lbImg.offsetWidth; lbImg.style.animation = '';
   }
-  $$('.cert-thumb').forEach(btn => btn.addEventListener('click', () => {
-    lbOpener = btn;
-    showCert(+btn.dataset.cert);
+  function openLb(items, i, opener) {
+    lbItems = items; lbOpener = opener;
+    showCert(i);
     lb.showModal();
     document.documentElement.classList.add('no-scroll');
-  }));
+  }
+  // Les titres sont lus à l'ouverture : ils suivent la langue active
+  $$('.cert-thumb').forEach(btn => btn.addEventListener('click', () => openLb(certs.map(card => {
+    const img = card.querySelector('img');
+    return { src: img.dataset.full || img.getAttribute('src'), alt: img.alt,
+      title: card.querySelector('h3').textContent + ' · ' + card.querySelector('[data-i18n$="_date"]').textContent };
+  }), +btn.dataset.cert, btn)));
+  $$('.proj-gallery').forEach(gal => {
+    const name = gal.closest('.proj-card').querySelector('h3').textContent;
+    const shots = [...gal.querySelectorAll('.pg-thumb')];
+    shots.forEach(btn => btn.addEventListener('click', () => openLb(shots.map(b => {
+      const alt = b.querySelector('img').alt;
+      return { src: b.dataset.full, alt, title: name + ' · ' + alt };
+    }), +btn.dataset.shot, btn)));
+  });
   $('#lbClose').addEventListener('click', () => lb.close());
   $('#lbPrev').addEventListener('click', () => showCert(lbIndex - 1));
   $('#lbNext').addEventListener('click', () => showCert(lbIndex + 1));
