@@ -629,7 +629,7 @@ html.menu-open .drawer-links li { opacity: 1; transform: none; transition-delay:
 .about-grid { display: grid; gap: clamp(2.5rem, 5vw, 4rem); align-items: center; }
 .about-card { position: relative; width: min(300px, 82%); margin-inline: auto; }
 .about-photo { padding: 4px; border-radius: 24px; background: linear-gradient(160deg, var(--accent), var(--navy-700)); box-shadow: var(--shadow-hover); }
-.about-photo img, .about-photo .photo-fallback { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 20px; }
+.about-photo img, .about-photo .photo-fallback { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 20px; }
 .about-photo .photo-fallback { border-radius: 20px; }
 .code-badge {
   position: absolute; top: 22px; inset-inline-start: -14px; display: grid; place-items: center; width: 48px; height: 48px;
