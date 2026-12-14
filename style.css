@@ -342,6 +342,8 @@ a[aria-label="Instagram"] { background: radial-gradient(circle at 30% 107%, #fdf
 a[aria-label="LinkedIn"] { background: #0a66c2; }
 a[aria-label="GitHub"] { background: #24292f; }
 a[aria-label="TikTok"] { background: #010101; }
+a[aria-label="Telegram"] { background: #229ed9; }
+.tg-ico { width: 1em; height: 1em; fill: currentColor; flex: none; display: inline-block; vertical-align: -.125em; }
 
 /* Visuels illustratifs (issus des maquettes) */
 .art img {
