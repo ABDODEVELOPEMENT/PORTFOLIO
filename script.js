@@ -73,6 +73,7 @@
       // textes avec balises (uniquement nos propres chaînes, jamais de saisie utilisateur)
       $$('[data-i18n-html]').forEach(el => { const v = dict[el.dataset.i18nHtml]; if (v && el.innerHTML !== v) el.innerHTML = v; });
       $$('[data-i18n-aria]').forEach(el => { const v = dict[el.dataset.i18nAria]; if (v) el.setAttribute('aria-label', v); });
+      $$('[data-i18n-alt]').forEach(el => { const v = dict[el.dataset.i18nAlt]; if (v && el.alt !== v) el.alt = v; });
     }
     // texte alternatif des certificats = titre + date affichés dans la langue courante
     $$('.cert').forEach(c => { c.querySelector('img').alt = c.querySelector('h3').textContent + ' — ' + c.querySelector('[data-i18n$="_date"]').textContent; });

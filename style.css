@@ -1003,6 +1003,17 @@ html.menu-open .drawer-links li { opacity: 1; transform: none; transition-delay:
 .proj-tags i { font-size: .75rem; color: var(--ink); }
 [data-theme="dark"] .proj-tags .ti-invert { filter: invert(1); }
 .proj-body { display: grid; gap: .75rem; }
+/* Cartes projets avec capture d'écran et liens */
+.proj-cover { display: block; overflow: hidden; border-radius: 14px; border: 1px solid var(--border); background: var(--surface-2, #0b1833); }
+.proj-cover img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; transition: transform .6s var(--ease); }
+@media (hover: hover) { a.proj-cover:hover img { transform: scale(1.04); } }
+.pj-svg { width: 1em; height: 1em; flex: none; }
+.proj-ico .pj-svg { width: 1.45rem; height: 1.45rem; }
+.proj-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
+.proj-links .btn { padding-inline: .7rem; font-size: .88rem; white-space: normal; text-align: center; }
+.proj-soon { display: flex; align-items: center; gap: .5rem; font-size: .84rem; font-weight: 600; color: var(--muted); }
+.proj-soon i { color: var(--ink); }
+@media (max-width: 379px) { .proj-links { grid-template-columns: minmax(0, 1fr); } }
 
 /* =====================================================================
    10. LANGUES & CENTRES D'INTÉRÊT
