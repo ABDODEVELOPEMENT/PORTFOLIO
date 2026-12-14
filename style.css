@@ -337,6 +337,7 @@ main:focus { outline: none; }
   transition: transform var(--t) var(--ease), box-shadow var(--t);
 }
 @media (hover: hover) { .socials a:hover, .ct-socials a:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(2, 8, 22, .28); } }
+.socials a[hidden], .ct-socials a[hidden] { display: none; }
 a[aria-label="YouTube"] { background: #e62117; }
 a[aria-label="Instagram"] { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285aeb 90%); }
 a[aria-label="LinkedIn"] { background: #0a66c2; }
@@ -363,7 +364,7 @@ a[aria-label="Telegram"] { background: #229ed9; }
   padding-block: var(--section-y);
   background: radial-gradient(70% 55% at 50% 0%, var(--glow), transparent 70%), var(--bg);
 }
-:is(.about-hero, .skills-hero, .exp-hero, .trading, .li-hero) { background-color: var(--bg-alt); background-image: radial-gradient(70% 55% at 50% 0%, var(--glow), transparent 70%); }
+:is(.about-hero, .journey, .edu-hero, .trading, .li-hero) { background-color: var(--bg-alt); background-image: radial-gradient(70% 55% at 50% 0%, var(--glow), transparent 70%); }
 :is(.about-hero, .journey, .skills-hero, .edu-hero, .exp-hero, .proj-hero, .trading, .mindset, .li-hero, .ct-hero) + :is(section) { border-top: 1px solid var(--border); }
 
 /* =====================================================================
@@ -1013,6 +1014,8 @@ html.menu-open .drawer-links li { opacity: 1; transform: none; transition-delay:
 .proj-links .btn { padding-inline: .7rem; font-size: .88rem; white-space: normal; text-align: center; }
 .proj-soon { display: flex; align-items: center; gap: .5rem; font-size: .84rem; font-weight: 600; color: var(--muted); }
 .proj-soon i { color: var(--ink); }
+.proj-content { display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+.proj-card.featured .proj-cover { border-color: var(--border-strong); }
 @media (max-width: 379px) { .proj-links { grid-template-columns: minmax(0, 1fr); } }
 
 /* =====================================================================
@@ -1216,6 +1219,7 @@ html.menu-open .drawer-links li { opacity: 1; transform: none; transition-delay:
 
 /* ≥ 1024 px — petits portables : navigation complète */
 @media (min-width: 1024px) {
+  .proj-card.featured.has-cover { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1.75rem; align-items: center; }
   .nav-links { display: flex; flex: 1; justify-content: center; min-width: 0; }
   .brand, .nav-actions { flex: 0 0 auto; }
   /* 7 liens : sur les portables étroits on garde seulement la photo du logo */

@@ -177,10 +177,10 @@
     underline.style.width = (a.offsetWidth - pad * 2) + 'px';
     underline.style.opacity = 1;
   }
-  // « Langues & intérêts » n'a pas d'entrée de menu : on garde « Projets » actif
+  // Sections sans entrée de menu : on garde actif le lien de la section précédente
   const navTarget = (id, drawer) => (drawer
     ? { mindset: 'trading', langues: 'trading' }
-    : { trading: 'projets', mindset: 'projets', langues: 'projets' })[id] || id;
+    : { trading: 'experience', mindset: 'experience', langues: 'experience' })[id] || id;
   const spy = new IntersectionObserver(entries => {
     entries.forEach(en => {
       if (!en.isIntersecting) return;
