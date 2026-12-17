@@ -1020,7 +1020,17 @@ html.menu-open .drawer-links li { opacity: 1; transform: none; transition-delay:
 .proj-media { display: flex; flex-direction: column; gap: .6rem; min-width: 0; }
 button.proj-cover { position: relative; width: 100%; padding: 0; cursor: zoom-in; font: inherit; color: inherit; }
 .pg-badge { position: absolute; inset-inline-end: .7rem; bottom: .7rem; display: inline-flex; align-items: center; gap: .4rem; padding: .35rem .7rem; border-radius: 999px; font-size: .78rem; font-weight: 600; color: #fff; background: rgba(4, 10, 24, .78); border: 1px solid rgba(74, 144, 217, .45); backdrop-filter: blur(6px); }
-.pg-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .45rem; margin: 0; padding: 0; list-style: none; }
+.pg-strip { display: flex; gap: .45rem; margin: 0; padding: 0; list-style: none; }
+.pg-strip li { flex: 1 1 0; min-width: 0; }
+/* Détails dépliables d'un projet (description, fonctionnalités, points techniques) */
+.proj-details { border-top: 1px solid var(--border); padding-top: .75rem; }
+.proj-details summary { display: inline-flex; align-items: center; gap: .5rem; cursor: pointer; list-style: none; font-size: .88rem; font-weight: 600; color: var(--ink); }
+.proj-details summary::-webkit-details-marker { display: none; }
+.proj-details summary i { font-size: .7rem; transition: transform .3s var(--ease); }
+.proj-details[open] summary i { transform: rotate(180deg); }
+.proj-details summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.proj-details > .proj-desc { margin-top: .75rem; }
+.proj-details h4 { margin: 1rem 0 .5rem; font-size: .92rem; color: var(--heading); }
 .pg-strip .pg-thumb { display: block; width: 100%; padding: 0; overflow: hidden; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2, #0b1833); cursor: zoom-in; transition: border-color .25s, transform .25s var(--ease); }
 .pg-strip img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: top; }
 .pg-thumb:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -1028,7 +1038,11 @@ button.proj-cover { position: relative; width: 100%; padding: 0; cursor: zoom-in
   button.proj-cover:hover img { transform: scale(1.04); }
   .pg-strip .pg-thumb:hover { border-color: var(--accent); transform: translateY(-2px); }
 }
-@media (max-width: 479px) { .pg-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 479px) {
+  .pg-strip { flex-wrap: wrap; }
+  .pg-strip li { flex: 0 0 calc((100% - .9rem) / 3); }
+  .pg-strip:has(li:nth-child(7)) li { flex-basis: calc((100% - 1.35rem) / 4); }
+}
 @media (max-width: 379px) { .proj-links { grid-template-columns: minmax(0, 1fr); } }
 
 /* =====================================================================
@@ -1233,6 +1247,7 @@ button.proj-cover { position: relative; width: 100%; padding: 0; cursor: zoom-in
 /* ≥ 1024 px — petits portables : navigation complète */
 @media (min-width: 1024px) {
   .proj-card.featured.has-cover { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1.75rem; align-items: center; }
+  .proj-card.featured.has-cover:has(.proj-details[open]) { align-items: start; }
   .nav-links { display: flex; flex: 1; justify-content: center; min-width: 0; }
   .brand, .nav-actions { flex: 0 0 auto; }
   /* 7 liens : sur les portables étroits on garde seulement la photo du logo */
